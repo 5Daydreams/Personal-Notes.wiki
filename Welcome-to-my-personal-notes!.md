@@ -1,5 +1,3 @@
-# Starting out!
-
 Greetings, internet traveler. I am a game-programmer and I do not know a lot about programming. Yet.
 
 The objective of this wiki page is to be my guide and maybe your guide in future of your programming studies.

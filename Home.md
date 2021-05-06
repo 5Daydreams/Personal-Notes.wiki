@@ -6,4 +6,4 @@ With all that being said, I should probably begin by saying that this is my solu
 
 So yeah - this is going to have a lot more of a blog-like structure than a wiki structure. I wish you a happy reading here :)
 
-Entry: 2021_05_06
+Entry date: 2021_05_06

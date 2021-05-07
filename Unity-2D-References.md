@@ -15,6 +15,8 @@ I had learned some of the basics on how C++ worked before I got into game develo
 
 # Not so Basic
 
+This is stuff that is still easy to grasp, and super useful for programming! But they're not the kind of thing I'd supply as reference for someone who refers to themselves as "I just want to make a game". This section is all about what helps you during development, but isn't something like a "How to design this or that mechanic", instead it's a great section for programmers looking to improve their team's workflow.
+
 [Code Monkey - 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)
 
 [Dapper Dino - Event Architecture](https://www.youtube.com/watch?v=iXNwWpG7EhM&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=63&t=484s)

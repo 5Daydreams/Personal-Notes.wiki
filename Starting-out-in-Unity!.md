@@ -3,3 +3,7 @@ I had learned some of the basics on how C++ worked before I got into unity devel
 I recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only know how to make games today because of these youtube channels and series.
 
 [Mr Taft's Zelda-like tutorial](https://www.youtube.com/watch?v=F5sMq8PrWuM)
+
+[Couch Ferret's 2D Player Movement and Pixel Art](https://www.youtube.com/watch?v=ty-RxDy9_SQ)
+
+[Brackeys' 2D Platformer Movement](https://www.youtube.com/watch?v=dwcT-Dch0bA&t=795s)

@@ -6,4 +6,6 @@ I recommend these tutorials because I had never worked with unity before, and th
 
 [Couch Ferret's 2D Player Movement and Pixel Art](https://www.youtube.com/watch?v=ty-RxDy9_SQ)
 
-[Brackeys' 2D Platformer Movement Tutorial](https://www.youtube.com/watch?v=dwcT-Dch0bA&t=795s)
+[Brackeys' 2D Platformer Movement Tutorial](https://www.youtube.com/watch?v=dwcT-Dch0bA)
+
+[Code Monkey's 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)

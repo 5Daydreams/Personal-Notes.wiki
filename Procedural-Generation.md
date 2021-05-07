@@ -20,7 +20,7 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Miscellaneous
 
-[Kate Compton's GDC on Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) (God, I really love this woman!)
+[Kate Compton's GDC on Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) (God, I really love her content!)
 
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)
 

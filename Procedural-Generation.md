@@ -1,8 +1,8 @@
-This is a link library to topics I've studied regarding procedural generation, I intend to organize them better as time goes on, but for now, here's the idea:
+This is a link library to topics I've studied regarding procedural generation, I intend to organize them better as time goes on, but for now, here's the idea: (btw, I'm going to refer to both "procedural content generation" and "procedural generation" as PCG, as they're usually interchangeable)
 
 Noise - contains implementations and examples regarding noise generation, which is useful to control the randomness in specific ways, tailoring it to your needs. I currently do not have applications paired with their noise type, but I should do that soon.
 
-Inspiration and Ideas - this is where there's not a lot of direct craftsmanship
+Inspiration and Ideas - this is where there's not a lot of direct coding, but mostly analysis on how and why procedural generaton is useful or interesting. I highly suggest watching these only after you're a bit more advanced and don't know where to go. I also highly reccomend watching them before you know anything about PCG 
 
 # Noise 
 

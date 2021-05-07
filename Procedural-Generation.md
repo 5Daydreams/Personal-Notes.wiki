@@ -10,6 +10,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Inspirations and Ideas
 
+[Kate Compton's GDC on Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) (God, I really love her content!)
+
 [Tim Holman - Generative Art Speedrun](https://www.youtube.com/watch?v=4Se0_w0ISYk)
 
 # Noise 
@@ -19,8 +21,6 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 [Brackeys - Perlin Noise](https://www.youtube.com/watch?v=bG0uEXV6aHQ)
 
 # Miscellaneous
-
-[Kate Compton's GDC on Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) (God, I really love her content!)
 
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)
 

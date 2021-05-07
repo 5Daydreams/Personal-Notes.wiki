@@ -1,6 +1,6 @@
-I had learned some of the basics on how C++ worked before I got into unity development. That being said, I _had a headstart with coding_ but I still would 
+# Fundamentals
 
-I recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only know how to make games today because of these youtube channels and series.
+I had learned some of the basics on how C++ worked before I got into game development. That being said, I _had a headstart with coding_ but I still would recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only know how to make games today because of these youtube channels and series.
 
 [Mr Taft - Zelda-like Tutorial](https://www.youtube.com/watch?v=F5sMq8PrWuM)
 
@@ -11,6 +11,9 @@ I recommend these tutorials because I had never worked with unity before, and th
 [Sharp Accent - Build the Snake Game in Unity](https://www.youtube.com/watch?v=N0QbmNZlxhw&list=PL1bPKmY0c-wnka3TTQhX7mfn9UoVXNP3H)
 
 [gamesplusjames - Grid Movement Tutorial](https://www.youtube.com/watch?v=mbzXIOKZurA&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=29) - this system is great even for non-grid movement
+
+
+# Not so Basic
 
 [Code Monkey - 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)
 

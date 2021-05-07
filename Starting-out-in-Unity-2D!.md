@@ -8,6 +8,8 @@ I recommend these tutorials because I had never worked with unity before, and th
 
 [Brackeys' 2D Platformer Movement Tutorial](https://www.youtube.com/watch?v=dwcT-Dch0bA)
 
+[Sharp Accent - Build the Snake Game in Unity](https://www.youtube.com/watch?v=N0QbmNZlxhw&list=PL1bPKmY0c-wnka3TTQhX7mfn9UoVXNP3H)
+
 [gamesplusjames' Grid Movement Tutorial](https://www.youtube.com/watch?v=mbzXIOKZurA&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=29) - this system is great even for non-grid movement
 
 [Code Monkey's 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)

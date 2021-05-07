@@ -2,16 +2,16 @@ I had learned some of the basics on how C++ worked before I got into unity devel
 
 I recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only know how to make games today because of these youtube channels and series.
 
-[Mr Taft's Zelda-like Tutorial](https://www.youtube.com/watch?v=F5sMq8PrWuM)
+[Mr Taft - Zelda-like Tutorial](https://www.youtube.com/watch?v=F5sMq8PrWuM)
 
-[Couch Ferret's 2D Player Movement and Pixel Art](https://www.youtube.com/watch?v=ty-RxDy9_SQ)
+[Couch Ferret - 2D Player Movement and Pixel Art](https://www.youtube.com/watch?v=ty-RxDy9_SQ)
 
-[Brackeys' 2D Platformer Movement Tutorial](https://www.youtube.com/watch?v=dwcT-Dch0bA)
+[Brackeys - 2D Platformer Movement Tutorial](https://www.youtube.com/watch?v=dwcT-Dch0bA)
 
 [Sharp Accent - Build the Snake Game in Unity](https://www.youtube.com/watch?v=N0QbmNZlxhw&list=PL1bPKmY0c-wnka3TTQhX7mfn9UoVXNP3H)
 
-[gamesplusjames' Grid Movement Tutorial](https://www.youtube.com/watch?v=mbzXIOKZurA&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=29) - this system is great even for non-grid movement
+[gamesplusjames - Grid Movement Tutorial](https://www.youtube.com/watch?v=mbzXIOKZurA&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=29) - this system is great even for non-grid movement
 
-[Code Monkey's 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)
+[Code Monkey - 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)
 
 [Infallible Code - Introduction to SOLID Principles in Unity](https://www.youtube.com/watch?v=QDldZWvNK_E) - this one might be a little advanced and abstract for people just starting out, but it's the gateway to becoming a good programmer. I'll leave it here because this is something I believe a good developer should eventually learn.

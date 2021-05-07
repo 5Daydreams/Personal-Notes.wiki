@@ -5,6 +5,8 @@ Inspiration and Ideas - this is where there's not a lot of direct coding, but mo
 
 Noise - contains implementations and examples regarding noise generation, which is useful to control the randomness of your generator in specific ways, studying these are what will allow you to have a PCG which is better suited to your needs. I currently do not have applications paired with their noise type, but I want to do that soon.
 
+Code Samples - Things that apply content with the source code available to follow
+
 Miscellaneous - I still have no idea how to classify these, but they either are tangents or cool applications.
 
 
@@ -22,7 +24,7 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 [Brackeys - Perlin Noise](https://www.youtube.com/watch?v=bG0uEXV6aHQ)
 
-# Miscellaneous
+# Code Samples
 
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)
 
@@ -31,4 +33,7 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 [Free Code Camp - Recursion](https://www.freecodecamp.org/news/recursion-doesnt-have-to-be-scary/)
 
 [Path of Exile's Loot Table - Analysis with Source Code](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+# Miscellaneous
+
 

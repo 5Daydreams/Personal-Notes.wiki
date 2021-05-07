@@ -28,3 +28,5 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 [Free Code Camp - Recursion](https://www.freecodecamp.org/news/recursion-doesnt-have-to-be-scary/)
 
+[Dwarf Fortress Analysis with free Source Code](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+

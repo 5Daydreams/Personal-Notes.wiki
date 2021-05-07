@@ -20,6 +20,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Miscellaneous
 
+[Kate Compton's GDC on Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) (God, how I love this woman!)
+
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)
 
 [One Lode Coder - Procedural Universe](https://www.youtube.com/watch?v=ZZY9YE7rZJw&list=WL&index=77)

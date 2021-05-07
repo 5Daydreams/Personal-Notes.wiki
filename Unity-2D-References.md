@@ -1,4 +1,4 @@
-# Fundamentals
+# Unity 2D Fundamentals
 
 I had learned some of the basics on how C++ worked before I got into game development. That being said, I _had a headstart with coding_ but I still would recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only know how to make games today because of these youtube channels and series.
 
@@ -13,7 +13,7 @@ I had learned some of the basics on how C++ worked before I got into game develo
 [gamesplusjames - Grid Movement Tutorial](https://www.youtube.com/watch?v=mbzXIOKZurA&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=29) - this system is great even for non-grid movement
 
 
-# Not so Basic
+# Okay, I got the ropes!
 
 This is stuff that is still easy to grasp, and super useful for programming! But they're not the kind of thing I'd supply as reference for someone who refers to themselves as "I just want to make a game". This section is all about what helps you during development, but isn't something like a "How to design this or that mechanic", instead it's a great section for programmers looking to improve their team's workflow.
 

@@ -16,6 +16,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Noise 
 
+[Ronja - Noise Functions for shaders](https://www.ronja-tutorials.com/noise) - this is a god damn amazing set of tutorials. All hail the mighty Ronja!
+
 [Coding Train - Worley Noise](https://www.youtube.com/watch?v=4066MndcyCk&list=WL&index=67)
 
 [Brackeys - Perlin Noise](https://www.youtube.com/watch?v=bG0uEXV6aHQ)

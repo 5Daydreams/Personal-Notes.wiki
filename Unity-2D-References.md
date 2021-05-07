@@ -8,6 +8,8 @@ I had learned some of the basics on how C++ worked before I got into game develo
 
 [Brackeys - 2D Platformer Movement Tutorial](https://www.youtube.com/watch?v=dwcT-Dch0bA)
 
+[Board To Bits Games - Building a Better Jump in 4 lines of code](https://www.youtube.com/watch?v=7KiK0Aqtmzc)
+
 [Sharp Accent - Build the Snake Game in Unity](https://www.youtube.com/watch?v=N0QbmNZlxhw&list=PL1bPKmY0c-wnka3TTQhX7mfn9UoVXNP3H)
 
 [gamesplusjames - Grid Movement Tutorial](https://www.youtube.com/watch?v=mbzXIOKZurA&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=29) - this system is great even for non-grid movement

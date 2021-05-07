@@ -4,4 +4,6 @@
 
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)
 
+[One Lode Coder - Procedural Universe](https://www.youtube.com/watch?v=ZZY9YE7rZJw&list=WL&index=77)
+
 [Free Code Camp - Recursion](https://www.freecodecamp.org/news/recursion-doesnt-have-to-be-scary/)

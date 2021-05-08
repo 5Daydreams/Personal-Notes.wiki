@@ -5,7 +5,7 @@ Inspiration and Ideas - this is where there's not a lot of direct coding, but mo
 
 Noise - contains implementations and examples regarding noise generation, which is useful to control the randomness of your generator in specific ways, studying these are what will allow you to have a PCG which is better suited to your needs. I currently do not have applications paired with their noise type, but I want to do that soon.
 
-Code Samples - Things that apply content with the source code available to follow
+Code Samples - Any tutorial/article where there's an explanation of the logic and code samples.
 
 Miscellaneous - I still have no idea how to classify these, but they either are tangents or cool applications.
 

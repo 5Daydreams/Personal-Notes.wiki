@@ -25,7 +25,7 @@ This is stuff that is still easy to grasp, and super useful for programming! But
 
 [Dapper Dino - Event Architecture](https://www.youtube.com/watch?v=iXNwWpG7EhM&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=63&t=484s)
 
-[Infallible Code - Introduction to SOLID Principles in Unity](https://www.youtube.com/watch?v=QDldZWvNK_E) - this one might be a little advanced and abstract for people just starting out, but it's the gateway to becoming a good programmer. I'll leave it here because this is something I believe a good developer should eventually learn.
+[Infallible Code - Introduction to SOLID Principles in Unity](https://www.youtube.com/watch?v=QDldZWvNK_E)
 
 [Infallible Code - Cleaning up code](https://www.youtube.com/watch?v=cmh5WzEqbDI&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=58)
 

@@ -12,7 +12,7 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Inspirations and Ideas
 
-[Kate Compton's GDC on Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) - golly, I really love her content! (Kate, if you ever find this, I love your work <3 )
+[Kate Compton's GDC talk - Procedural Generation](https://www.youtube.com/watch?v=WumyfLEa6bU&t=12s) - Kate, if you ever find this, I love your work - huge fan <3
 
 [Tim Holman - Generative Art Speedrun](https://www.youtube.com/watch?v=4Se0_w0ISYk)
 

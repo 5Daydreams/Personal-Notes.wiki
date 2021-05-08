@@ -40,6 +40,6 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Miscellaneous
 
-[Coding Train - Genetic Algorithm](https://www.youtube.com/watch?v=-jv3CgDN9sc&list=LL&index=30&t=4s) - I'm including this because it's a tool that help us "fish" the correct result in a bad random generator.
+[Coding Train - Genetic Algorithm](https://www.youtube.com/watch?v=-jv3CgDN9sc&list=LL&index=30&t=4s) - I'm including this because it's a tool that helps us "fish" the correct result in a bad random generator.
 
 [Proc Jam - the Procedural Generation Game Jam](https://www.procjam.com/)

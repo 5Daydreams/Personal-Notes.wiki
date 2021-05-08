@@ -30,6 +30,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 [One Lode Coder - Procedural Universe](https://www.youtube.com/watch?v=ZZY9YE7rZJw&list=WL&index=77)
 
+[One Lone Coder - Procedural Mazes](https://www.youtube.com/watch?v=Y37-gB83HKE)
+
 [Free Code Camp - Recursion](https://www.freecodecamp.org/news/recursion-doesnt-have-to-be-scary/)
 
 [Path of Exile's Loot Table - Analysis with Source Code](https://www.youtube.com/watch?v=dQw4w9WgXcQ)

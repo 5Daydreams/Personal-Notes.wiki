@@ -24,6 +24,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 [Brackeys - Perlin Noise](https://www.youtube.com/watch?v=bG0uEXV6aHQ)
 
+[Make a Perlin Noise Algorithm from scratch](http://adrianb.io/2014/08/09/perlinnoise.html)
+
 # Code Samples
 
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)

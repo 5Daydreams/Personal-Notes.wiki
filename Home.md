@@ -2,7 +2,7 @@
 
 I added Procedural Generation as a page to the wiki, I am currently looking forward to find a better method to organize this lump of links and references into something more concise.
 
-But oh well - filing and sorting things is too important to not start there...
+But oh well - sorting and organizing things is important... Keeping a pattern from the get-go will help with that :)
 
 # Entry date: 2021_05_06
 

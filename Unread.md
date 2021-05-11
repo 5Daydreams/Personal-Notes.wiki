@@ -33,3 +33,5 @@ Things I've yet to read thoroughly:
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
 
 [Links from Vamolessa](https://github.com/vamolessa/wiki/wiki/minimalist-code)
+
+[Semantic Compression](https://caseymuratori.com/blog_0015)

@@ -6,7 +6,7 @@ Things I've yet to read thoroughly:
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
 
-[Catlike Coding](https://catlikecoding.com/unity/tutorials/)
+[Catlike Coding Home](https://catlikecoding.com/unity/tutorials/)
 
 [Catlike Coding - Marching Squares](https://catlikecoding.com/unity/tutorials/marching-squares/)
 
@@ -18,7 +18,7 @@ Things I've yet to read thoroughly:
 
 [Game Programming Lectures](http://www.cs.umd.edu/class/spring2016/cmsc425/Lects/cmsc425-spring16-lects.pdf)
 
-[Unity Toon Shader](https://roystan.net/articles/toon-shader.html)
+[Unity - Toon Shader](https://roystan.net/articles/toon-shader.html)
 
 [Wiki ?: operator](https://en.wikipedia.org/wiki/%3F:)
 
@@ -28,10 +28,12 @@ Things I've yet to read thoroughly:
 
 [Febucci's Blog](https://www.febucci.com/blog/)
 
-[Freya's amazing Shader course](https://www.youtube.com/watch?v=E4PHFnvMzFc&t=5059s&ab_channel=FreyaHolm%C3%A9r)
+[Freya - amazing Shader course](https://www.youtube.com/watch?v=E4PHFnvMzFc&t=5059s&ab_channel=FreyaHolm%C3%A9r)
 
-[Ronja's Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
+[Ronja - Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
 
 [Links from Vamolessa](https://github.com/vamolessa/wiki/wiki/minimalist-code)
 
 [Semantic Compression](https://caseymuratori.com/blog_0015)
+
+[GDC - Data Oriented Design C++](https://www.youtube.com/watch?v=rX0ItVEVjHc&ab_channel=CppCon)

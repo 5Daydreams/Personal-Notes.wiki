@@ -31,3 +31,5 @@ Things I've yet to read thoroughly:
 [Freya's amazing Shader course](https://www.youtube.com/watch?v=E4PHFnvMzFc&t=5059s&ab_channel=FreyaHolm%C3%A9r)
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
+
+[Links from Vamolessa](https://github.com/vamolessa/wiki/wiki/minimalist-code)

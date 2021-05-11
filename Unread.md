@@ -24,4 +24,7 @@ Things I've yet to read thoroughly:
 
 [Rust by example](https://doc.rust-lang.org/stable/rust-by-example/)
 
+[CGProgram Wiki](https://en.wikibooks.org/wiki/Cg_Programming/Unity)
+
+
 

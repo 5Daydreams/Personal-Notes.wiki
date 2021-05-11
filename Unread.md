@@ -1,10 +1,11 @@
 Things I've yet to read thoroughly:
 
-# Generics
+# Videos
 
 [Coding Train - Marching Cubes](https://www.youtube.com/watch?v=0ZONMNUKTfU&t=40s&ab_channel=TheCodingTrain)
 
-[L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
+
+[Freya - amazing Shader course](https://www.youtube.com/watch?v=E4PHFnvMzFc&t=5059s&ab_channel=FreyaHolm%C3%A9r)
 
 # Catlike Coding
 
@@ -15,6 +16,8 @@ Things I've yet to read thoroughly:
 [Catlike Coding - Numberflow (Procedural Textures)](https://catlikecoding.com/numberflow/)
 
 # Articles
+
+[L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
 
 [Procedural Generation 101 Article](https://johnnycode.com/2016/11/08/procedural-generation-101-for-games/)
 
@@ -31,8 +34,6 @@ Things I've yet to read thoroughly:
 [CGProgram Wiki](https://en.wikibooks.org/wiki/Cg_Programming/Unity)
 
 [Febucci's Blog](https://www.febucci.com/blog/)
-
-[Freya - amazing Shader course](https://www.youtube.com/watch?v=E4PHFnvMzFc&t=5059s&ab_channel=FreyaHolm%C3%A9r)
 
 [Ronja - Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
 

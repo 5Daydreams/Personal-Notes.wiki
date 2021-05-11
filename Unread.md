@@ -28,5 +28,6 @@ Things I've yet to read thoroughly:
 
 [Febucci's Blog](https://www.febucci.com/blog/)
 
+[Freya's amazing Shader course](https://www.youtube.com/watch?v=E4PHFnvMzFc&t=5059s&ab_channel=FreyaHolm%C3%A9r)
 
-
+[Ronja's Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)

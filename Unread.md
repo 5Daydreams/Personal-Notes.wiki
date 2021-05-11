@@ -10,3 +10,5 @@ Things I've yet to read thoroughly:
 
 [Catlike Coding - Marching Squares](https://catlikecoding.com/unity/tutorials/marching-squares/)
 
+[Catlike Coding - Numberflow (Procedural Textures)](https://catlikecoding.com/numberflow/)
+

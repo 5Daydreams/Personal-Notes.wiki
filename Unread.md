@@ -26,5 +26,7 @@ Things I've yet to read thoroughly:
 
 [CGProgram Wiki](https://en.wikibooks.org/wiki/Cg_Programming/Unity)
 
+[Febucci's Blog](https://www.febucci.com/blog/)
+
 
 

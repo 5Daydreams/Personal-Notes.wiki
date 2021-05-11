@@ -19,7 +19,7 @@ Things I've yet to read thoroughly:
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
 
-[Procedural Generation 101 Article](https://johnnycode.com/2016/11/08/procedural-generation-101-for-games/)
+[Procedural Generation Blog Article](https://johnnycode.com/2016/11/08/procedural-generation-101-for-games/)
 
 [Procedural Generation SBGames Article](https://www.sbgames.org/proceedings2020/ComputacaoShort/209325.pdf)
 

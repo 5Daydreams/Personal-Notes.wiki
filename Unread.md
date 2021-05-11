@@ -20,4 +20,8 @@ Things I've yet to read thoroughly:
 
 [Unity Toon Shader](https://roystan.net/articles/toon-shader.html)
 
+[Wiki ?: operator](https://en.wikipedia.org/wiki/%3F:)
+
+[Rust by example](https://doc.rust-lang.org/stable/rust-by-example/)
+
 

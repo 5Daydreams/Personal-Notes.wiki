@@ -12,3 +12,12 @@ Things I've yet to read thoroughly:
 
 [Catlike Coding - Numberflow (Procedural Textures)](https://catlikecoding.com/numberflow/)
 
+[Procedural Generation 101 Article](https://johnnycode.com/2016/11/08/procedural-generation-101-for-games/)
+
+[Procedural Generation SBGames Article](https://www.sbgames.org/proceedings2020/ComputacaoShort/209325.pdf)
+
+[Game Programming Lectures](http://www.cs.umd.edu/class/spring2016/cmsc425/Lects/cmsc425-spring16-lects.pdf)
+
+[Unity Toon Shader](https://roystan.net/articles/toon-shader.html)
+
+

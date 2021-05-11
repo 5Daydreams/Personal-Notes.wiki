@@ -1,4 +1,4 @@
-Things I've yet to read thoroughly:
+Things that I either didn't read yet or didn't fully comprehend on previous reads:
 
 # Videos
 

@@ -28,6 +28,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Code Samples
 
+[Coding Train - Lorentz Attractor](https://www.youtube.com/watch?v=f0lkz2gSsIk&ab_channel=TheCodingTrain)
+
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)
 
 [One Lode Coder - Procedural Universe](https://www.youtube.com/watch?v=ZZY9YE7rZJw&list=WL&index=77)

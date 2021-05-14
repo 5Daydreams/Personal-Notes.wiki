@@ -16,6 +16,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 [Tim Holman - Generative Art Speedrun](https://www.youtube.com/watch?v=4Se0_w0ISYk)
 
+[Jamis Buck on several maze algorithms](http://weblog.jamisbuck.org/2011/2/7/maze-generation-algorithm-recap)
+
 # Noise 
 
 [Ronja - Noise Functions for shaders](https://www.ronja-tutorials.com/noise) - this is a god damn amazing set of tutorials. All hail the mighty Ronja!

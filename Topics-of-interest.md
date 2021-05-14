@@ -16,7 +16,9 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 [Catlike Coding - Numberflow (Procedural Textures)](https://catlikecoding.com/numberflow/)
 
-# Articles
+# Text
+
+[Pico-8 collisions](https://twitter.com/OuzzGame/status/1392968010307100674)
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
 

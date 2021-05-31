@@ -1,4 +1,4 @@
-This is a link library to topics I've studied regarding PCG, I intend to organize them better as time goes on, but for now, here's the idea: (btw, I'm going to refer to both "procedural content generation" and "procedural generation" as PCG, as they're usually interchangeable)
+This is a link-library to topics I've studied regarding PCG, I intend to organize them better as time goes on, but for now, here's the idea: (btw, I'm going to refer to both "procedural content generation" and "procedural generation" as PCG, as they're usually interchangeable)
 
 
 Inspiration and Ideas - this is where there's not a lot of direct coding, but mostly analysis on how and why procedural generaton is useful or interesting. I highly suggest watching these only after you're a bit more advanced and don't know where to go. I also highly reccomend watching them before you know anything about PCG to get hyped.

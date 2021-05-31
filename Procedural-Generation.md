@@ -30,6 +30,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 # Code Samples
 
+[Sebastian Lague - Procedural Cave Generation](https://www.youtube.com/watch?v=v7yyZZjF1z4&list=PLFt_AvWsXl0eZgMK_DT5_biRkWXftAOf9&ab_channel=SebastianLagueSebastianLagueVerified) - I recently played a bit with this and perlin noise and the results are really cool!
+
 [Coding Train - Lorentz Attractor](https://www.youtube.com/watch?v=f0lkz2gSsIk&ab_channel=TheCodingTrain)
 
 [Coding Train - Recursive Fractal Trees ](https://www.youtube.com/watch?v=0jjeOYMjmDU)

@@ -2,6 +2,8 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 # Videos
 
+[LeiosOS - a great youtube channel! I wish to explore more content in the future](https://www.youtube.com/channel/UCd0dc7kQA1FUpJ76o1EjLqQ)
+
 [Sebastian Lague - Marching Squares 2d cave generation](https://www.youtube.com/watch?v=yOgIncKp0BE&list=PLFt_AvWsXl0eZgMK_DT5_biRkWXftAOf9&index=2&ab_channel=SebastianLague)
 
 [Coding Train - Worley Noise](https://www.youtube.com/watch?v=4066MndcyCk&t=5s) - there's some awesome references to look at here

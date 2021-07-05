@@ -48,4 +48,6 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 [Semantic Compression](https://caseymuratori.com/blog_0015)
 
+[FreeCodeCamp on Functional Programming](https://www.freecodecamp.org/news/the-principles-of-functional-programming/)
+
 [GDC - Data Oriented Design C++](https://www.youtube.com/watch?v=rX0ItVEVjHc&ab_channel=CppCon)

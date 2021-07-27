@@ -1,5 +1,7 @@
 The craziest conundrums - lots of the stuff in here is pretty awesome, but it takes a little bit of time to get into how HLSL and shader coding works. If you've never programmed before, I highly recommend you not to focus here, but once you need to polish your artstuffs, this is heaven!
 
+[Some Blur tutorial I found in the wild net](https://danielilett.com/2019-05-08-tut1-3-smo-blur/)
+
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public
 
 [Febucci's Blog - there's more than just shaders](https://www.febucci.com/blog/)

@@ -1,8 +1,16 @@
+# Entry date: 2021_08_03
+
+I recently got back to adding content here - also filled up a LOT of shader stuff from a post-processing tutorial. I'm unsure as to how often I really should be updating my log entries, seeing how most stuff here is basically studied because of hype, lol.
+
+I'm going to be giving a whirl at unity's unit tests and some compute shader stuff in the near future, and afterwards I'll log what I found over here - that sounds like a nice study goal!
+
+
 # Entry date: 2021_05_07
 
 I added Procedural Generation as a page to the wiki, I am currently looking forward to find a better method to organize this lump of links and references into something more concise.
 
 But oh well - sorting and organizing things is important... Keeping a pattern from the get-go will help with that :)
+
 
 # Entry date: 2021_05_06
 

@@ -4,7 +4,7 @@ I recently got back to adding content here - also filled up a LOT of shader stuf
 
 I'm going to be giving a whirl at unity's unit tests and some compute shader stuff in the near future, and afterwards I'll log what I found over here - that sounds like a nice study goal!
 
-minor update (2021_08_05 : scratch out unit tests and compute shaders, I went into URP stuff)
+* minor update: (2021_08_05) scratch out unit tests and compute shaders, I decided to read up some URP stuff
 
 
 # Entry date: 2021_05_07

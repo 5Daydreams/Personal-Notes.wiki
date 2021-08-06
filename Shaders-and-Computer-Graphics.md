@@ -1,5 +1,7 @@
 The craziest conundrums - lots of the stuff in here is pretty awesome, but it takes a little bit of time to get into how HLSL and shader coding works. If you've never programmed before, I highly recommend you not to focus here, but once you need to polish your artstuffs, this is heaven!
 
+[Two toned toon-smoke](https://blog.ldev.app/building-a-toon-smoke-particle-shader-in-shader-graph/)
+
 [Some dude's tutorials on multi-lighting](https://blog.unity.com/technology/custom-lighting-in-shader-graph-expanding-your-graphs-in-2019)
 
 [Daniel Ilett's tutorials](https://danielilett.com/tutorials/) - a great series with sample code for lots of topics, including but not limited to shaders

@@ -8,6 +8,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public
 
+[Outline conundrums](https://alexanderameye.github.io/notes/rendering-outlines/)
+
 [Febucci's Blog - there's more than just shaders](https://www.febucci.com/blog/)
 
 [Crazy-ass geometry shaders](https://gamedevbill.com/unity-vertex-shader-and-geometry-shader-tutorial/)

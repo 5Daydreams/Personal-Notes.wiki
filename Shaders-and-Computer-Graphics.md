@@ -8,6 +8,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public
 
+[Data compression for files](https://blog.unity.com/technology/announcing-unitys-new-data-compression-team)
+
 [Outline conundrums](https://alexanderameye.github.io/notes/rendering-outlines/)
 
 [Jamie Wong: Metaballs and Marching Squares](http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/)

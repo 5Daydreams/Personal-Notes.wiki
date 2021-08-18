@@ -14,6 +14,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Jamie Wong: Metaballs and Marching Squares](http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/)
 
+[More Metaboiis](https://www.khanacademy.org/computer-programming/Metaballs!/6209526669246464)
+
 [Febucci's Blog - there's more than just shaders](https://www.febucci.com/blog/)
 
 [Crazy-ass geometry shaders](https://gamedevbill.com/unity-vertex-shader-and-geometry-shader-tutorial/)

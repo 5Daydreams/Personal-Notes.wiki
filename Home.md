@@ -1,10 +1,15 @@
-# Entry date: 2021_08_20
+# Entry date: 2021_08_20 (First week in FG_GP!)
 
 Holy dolphins, URP is awesome, but I found myself going all over the place. I am particularly interested in trying to work some metaballs with marching squares now - what I DID study was a bit of procedural mesh generation (which was awesome) and then I did some basic pixel shading stuff.
 
 AFTER THAT I got into some basic URP reading, and then I read/followed a tutorail for inverse-radius-squared-metaballs as a post-processing effect (with Unity's URP). The result however, was not entirely _what I expected_, and before I could notice, I was jamming into processing for some Creative Coding.
 
-All in all, I'd say I REALLY failed in setting meaningful goals for my studies over this and the last entry. But I did study some cool, relevant things while I was at it! I want to have a solid guideline as to WHAT I want to study in the future, and it honestly sucks to
+All in all, I'd say I REALLY failed in setting meaningful goals for my studies over this and the last entry. But I did study some cool, relevant things while I was at it! I want to have a solid guideline as to WHAT I want to study in the future, and it honestly sucks not to know how to predict the future, lol.
+
+The better idea would be to just document whatever I study, but it feels wrong to just "study anything!" because that can leave room for useless weeks if I'm not in the mood, lol. That being said, I am going to slightly change the model for my log entries from now on: 
+
+1. I think the best idea is to insert lots of reviewing/self-critic regarding the rhythm of my studies
+2. asdf
 
 As far as mesh generation goes, however - I think I did a sloppy job in learning how to set UVs and I should potentially review that bit of the mesh stuff.
 

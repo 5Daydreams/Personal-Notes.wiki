@@ -9,6 +9,8 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 [Sebastian Lague - Marching Squares 2d cave generation](https://www.youtube.com/watch?v=yOgIncKp0BE&list=PLFt_AvWsXl0eZgMK_DT5_biRkWXftAOf9&index=2&ab_channel=SebastianLague)
 
+[Daniel Illet's Metaballs for a revisit](https://danielilett.com/2020-03-28-tut5-2-urp-metaballs/)
+
 [Jamie Wong: Metaballs and Marching Squares](http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/)
 
 # Low Relevance / actual backlog

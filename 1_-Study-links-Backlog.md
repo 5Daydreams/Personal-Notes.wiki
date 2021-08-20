@@ -21,6 +21,8 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 [Ronja on Voronoise](https://www.ronja-tutorials.com/post/028-voronoi-noise/) (I am including this because of Jamie Wong's Khan academy thing, it looked too nice not to try and replicate)
 
+[Reddit post on metaballs with source code](https://www.reddit.com/r/Unity3D/comments/532un2/3d_metaballs_running_on_gpu_source_code_in_the/)
+
 # Low Relevance / actual backlog
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html) 

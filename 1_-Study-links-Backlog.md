@@ -13,6 +13,8 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 [Jamie Wong: Metaballs and Marching Squares](http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/)
 
+[Ronja on Voronoise](https://www.ronja-tutorials.com/post/028-voronoi-noise/) (I am including this because of Jamie Wong's Khan academy thing, it looked too nice not to try and replicate)
+
 # Low Relevance / actual backlog
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html) 

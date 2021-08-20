@@ -5,7 +5,13 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 # High relevance
 
+[VFX Breakdown of a real-life metaballs effect](https://www.youtube.com/watch?v=V8lqe_GH6QE&ab_channel=CGMatter)
+
+(Kinda pending) [A video on metaballs as a design tool](https://www.youtube.com/watch?v=PP14rVhgX9M&ab_channel=Blender)
+
 [Catlike Coding - Marching Squares](https://catlikecoding.com/unity/tutorials/marching-squares/)
+
+[Ryan's Metaballs article](http://www.geisswerks.com/ryan/BLOBS/blobs.html)
 
 [Sebastian Lague - Marching Squares 2d cave generation](https://www.youtube.com/watch?v=yOgIncKp0BE&list=PLFt_AvWsXl0eZgMK_DT5_biRkWXftAOf9&index=2&ab_channel=SebastianLague)
 

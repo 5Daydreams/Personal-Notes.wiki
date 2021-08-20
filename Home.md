@@ -10,9 +10,9 @@ All in all, I'd say I REALLY failed in setting meaningful goals for my studies o
 
 The better idea would be to just document whatever I study, but it feels wrong to just "study anything!" because that can leave room for useless weeks if I'm not in the mood, lol. That being said, I am going to slightly change the model for my log entries from now on: 
 
-1. (Rhythm Review) I will start with lots of reviewing/self-critic regarding the rhythm/improvement of my studies and miscellany
-2. (Topic Review) Then I will point out WHAT I did study, how did that go and add relevant comments regarding a give topic
-3. (Targetting) The final section will be a "prediction" of what I want to study and a second option, based on a backlog.
+1. (Rhythm Review) I will start with lots of reviewing/self-critic regarding the rhythm/improvement of my studies and log-entry miscellany like FG HOOOOYPE.
+2. (Topic Review) Then I will point out WHAT I did study, how did that go and add relevant comments regarding a give topic.
+3. (Targeting) The final section will be a "prediction" of what I want to study and a second option, based on a backlog. (Also some comments on decision making based on exposed topics.
 
 The objective with the new format is to just NOT alow myself to remain idle - in case I miss the idea of "having a goal", that's fine because I'll have a "second option", backlogging and optimizing backlog organization will be crucial to make this happen. (Which is something I'll have to go over for at least a few hours every week, but hey - always good to have what to do)
 
@@ -24,9 +24,19 @@ As far as mesh generation goes, however - I think I did a sloppy job in learning
 
 URP studies were uhh... bad? Total failure on not following it on my part. But that opened room to study other cool stuff.
 
-I started reading the problem-solving book by V. Anton Spraul - really neat stuff!
+I started reading the problem-solving book by V. Anton Spraul - really neat stuff! I would like to go over the ideas presented in the book in order to try and re-tackle mesh generation.
 
-I did 
+I did dip my toes into some stencil buffer shenanigans, but heck, as always I just ran away screaming because I had to read up a lot to have things understood, lol.
+
+3. Targeting ( + )
+
+Freya's recent Bezier video made me think... What could **I** do in terms of interesting math content? I do love myself some basic calculus and Algebra, but I think 3b1b has that covered nicely :v anyways - food for thought.
+
+I should review the UV stuff for my Torus and S-slice mesh generators. (I don't want to though lol)
+
+I found a Marching-Squares-Metaboiis article, it was a little sketchy with linear interpolation shenanigans, but the final result looks better than what I have, so I should jump into that.
+
+I don't know _what_ shader stuff I want to study, but I believe that Daniel Illet's dissolve or Ronja's Stencil Buffers are good second options
 
 # Entry date: 2021_08_03
 

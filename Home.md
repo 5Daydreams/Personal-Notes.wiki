@@ -36,7 +36,9 @@ I should review the UV stuff for my Torus and S-slice mesh generators. (I don't 
 
 I found a Marching-Squares-Metaboiis article, it was a little sketchy with linear interpolation shenanigans, but the final result looks better than what I have, so I should jump into that.
 
-I don't know _what_ shader stuff I want to study, but I believe that Daniel Illet's dissolve or Ronja's Stencil Buffers are good second options
+I don't know _what_ shader stuff I want to study, but I believe that Daniel Illet's dissolve or Ronja's Stencil Buffers are good options.
+
+That being said: I expect to work on metaballs that have an ACTUAL good look in 3d, and if that fails, I think Stencil Buffers is always there, looming over me.
 
 # Entry date: 2021_08_03
 

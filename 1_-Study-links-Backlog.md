@@ -34,3 +34,5 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 [Febucci's Blog](https://www.febucci.com/blog/) 
 
 [Ronja - Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true) 
+
+[Allan Zucconi's blog](https://www.alanzucconi.com/2015/06/10/a-gentle-introduction-to-shaders-in-unity3d/)

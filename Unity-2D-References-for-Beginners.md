@@ -1,6 +1,6 @@
 # Unity 2D Fundamentals
 
-I had learned some of the basics on how C++ worked before I got into game development. That being said, I _had a headstart with coding_ but I still would recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only know how to make games today because of these youtube channels and series.
+I had learned some of the basics on how C++ worked before I got into game development. That being said, I _had a headstart with coding_ but I still would recommend these tutorials because I had never worked with unity before, and these were the golden references that made me learn the basics. I think I only managed to get started in the industry because of these youtube channels and series.
 
 [Mr Taft - Zelda-like Tutorial](https://www.youtube.com/watch?v=F5sMq8PrWuM)
 

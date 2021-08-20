@@ -12,8 +12,8 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 # Low Relevance / actual backlog
 
-[L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
-[FreeCodeCamp on Functional Programming](https://www.freecodecamp.org/news/the-principles-of-functional-programming/)
-[Unity - Toon Shader](https://roystan.net/articles/toon-shader.html)
-[Febucci's Blog](https://www.febucci.com/blog/)
-[Ronja - Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
+[L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html) 
+[FreeCodeCamp on Functional Programming](https://www.freecodecamp.org/news/the-principles-of-functional-programming/) 
+[Unity - Toon Shader](https://roystan.net/articles/toon-shader.html) 
+[Febucci's Blog](https://www.febucci.com/blog/) 
+[Ronja - Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true) 

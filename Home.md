@@ -1,3 +1,14 @@
+# Entry date: 2021_08_20
+
+Holy dolphins, URP is awesome, but I found myself going all over the place. I am particularly interested in trying to work some metaballs with marching squares now - what I DID study was a bit of procedural mesh generation (which was awesome) and then I did some basic pixel shading stuff.
+
+AFTER THAT I got into some basic URP reading, and then I read/followed a tutorail for inverse-radius-squared-metaballs as a post-processing effect (with Unity's URP). The result however, was not entirely _what I expected_, and before I could notice, I was jamming into processing for some Creative Coding.
+
+All in all, I'd say I REALLY failed in setting meaningful goals for my studies over this and the last entry. But I did study some cool, relevant things while I was at it! I want to have a solid guideline as to WHAT I want to study in the future, and it honestly sucks to
+
+As far as mesh generation goes, however - I think I did a sloppy job in learning how to set UVs and I should potentially review that bit of the mesh stuff.
+
+
 # Entry date: 2021_08_03
 
 I recently got back to adding content here - also filled up a LOT of shader stuff from a post-processing tutorial. I'm unsure as to how often I really should be updating my log entries, seeing how most stuff here is basically studied because of hype, lol.

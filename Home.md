@@ -1,5 +1,7 @@
 # Entry date: 2021_08_20 (First week in FG_GP!)
 
+1. Rhythm Review
+
 Holy dolphins, URP is awesome, but I found myself going all over the place. I am particularly interested in trying to work some metaballs with marching squares now - what I DID study was a bit of procedural mesh generation (which was awesome) and then I did some basic pixel shading stuff.
 
 AFTER THAT I got into some basic URP reading, and then I read/followed a tutorail for inverse-radius-squared-metaballs as a post-processing effect (with Unity's URP). The result however, was not entirely _what I expected_, and before I could notice, I was jamming into processing for some Creative Coding.
@@ -8,11 +10,23 @@ All in all, I'd say I REALLY failed in setting meaningful goals for my studies o
 
 The better idea would be to just document whatever I study, but it feels wrong to just "study anything!" because that can leave room for useless weeks if I'm not in the mood, lol. That being said, I am going to slightly change the model for my log entries from now on: 
 
-1. I think the best idea is to insert lots of reviewing/self-critic regarding the rhythm of my studies
-2. asdf
+1. (Rhythm Review) I will start with lots of reviewing/self-critic regarding the rhythm/improvement of my studies and miscellany
+2. (Topic Review) Then I will point out WHAT I did study, how did that go and add relevant comments regarding a give topic
+3. (Targetting) The final section will be a "prediction" of what I want to study and a second option, based on a backlog.
+
+The objective with the new format is to just NOT alow myself to remain idle - in case I miss the idea of "having a goal", that's fine because I'll have a "second option", backlogging and optimizing backlog organization will be crucial to make this happen. (Which is something I'll have to go over for at least a few hours every week, but hey - always good to have what to do)
+
+So yeah, by the new model, the previous section was my Rhythm Review.
+
+2. Topic Review time!
 
 As far as mesh generation goes, however - I think I did a sloppy job in learning how to set UVs and I should potentially review that bit of the mesh stuff.
 
+URP studies were uhh... bad? Total failure on not following it on my part. But that opened room to study other cool stuff.
+
+I started reading the problem-solving book by V. Anton Spraul - really neat stuff!
+
+I did 
 
 # Entry date: 2021_08_03
 

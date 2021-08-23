@@ -8,7 +8,7 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public
 
-(GLSL SDF Functions)[http://mercury.sexy/hg_sdf/]
+[GLSL SDF Functions](http://mercury.sexy/hg_sdf/)
 
 [Data compression for files](https://blog.unity.com/technology/announcing-unitys-new-data-compression-team)
 

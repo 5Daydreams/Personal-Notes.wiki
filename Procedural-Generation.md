@@ -18,16 +18,6 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 [Jamis Buck on several maze algorithms](http://weblog.jamisbuck.org/2011/2/7/maze-generation-algorithm-recap)
 
-# Noise 
-
-[Ronja - Noise Functions for shaders](https://www.ronja-tutorials.com/noise) - this is a god damn amazing set of tutorials. All hail the mighty Ronja!
-
-[Coding Train - Worley Noise](https://www.youtube.com/watch?v=4066MndcyCk&list=WL&index=67)
-
-[Brackeys - Perlin Noise](https://www.youtube.com/watch?v=bG0uEXV6aHQ)
-
-[Make a Perlin Noise Algorithm from scratch](http://adrianb.io/2014/08/09/perlinnoise.html)
-
 # Code Samples
 
 [Sebastian Lague - Procedural Cave Generation](https://www.youtube.com/watch?v=v7yyZZjF1z4&list=PLFt_AvWsXl0eZgMK_DT5_biRkWXftAOf9&ab_channel=SebastianLagueSebastianLagueVerified) - I recently played a bit with this and perlin noise and the results are really cool!

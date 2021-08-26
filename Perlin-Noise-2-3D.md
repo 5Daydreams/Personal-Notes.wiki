@@ -8,4 +8,6 @@ I'd like to say a few words of my own when I get a better picture on how to even
 
 [Mandatory reference to the Brackeys video that hooked me in Perlin Noise](https://www.youtube.com/watch?v=bG0uEXV6aHQ&t=522s)
 
+[Coding train playlist on Perlin Noise: theory and applications!](https://www.youtube.com/watch?v=Qf4dIN99e2w&list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD)
+
 [A smart way to generate 3d Perlin Noise for Unity](https://www.youtube.com/watch?v=TZFv493D7jo&t=1s)

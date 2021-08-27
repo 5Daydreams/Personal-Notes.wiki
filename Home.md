@@ -1,3 +1,38 @@
+# Entry date: 2021_08_27 (Jocce is a madman)
+
+1. Rhythm Review
+
+I HAVE to stop pulling all-nighters. I didn't exist yesterday, and my workflow has been that much better today after some extra sleep hours. And without coffee, even.
+
+That being said, with regards to the code, I feel like I overpolished the Perlin Noise Assignment a bit too much (and had that grid-snap trouble, which took forever to fix) - I wholeheartedly hope that at least someone gets to read that implementation in the future, I'm actually quite proud of how it turned out :)
+
+And uhh... I _completely_ sunk myself into the Perlin thing, I believe the parallax assignment will be really fun to play with shaders, but I just can't get my hands off the Perlin-Walker right now 😛 
+
+Speaking about the parallax, I hope to find a smart way to deal with the transparency issue - I had not thought it through carefully before, so a cutoff value + a color-sampling-SDf might do the trick as opposed to my initial "value-reading" cutoff. I kind of wonder if this is heavy lifting for the GPU though.
+
+2. Topic Review
+
+Scratch anything and everything I hoped to do. This week was basically a LOT of code-polish, tiny method-refactoring shenanigans, and a pinch of SDf's.
+
+I _want_ to get back to SDF's and metaboiis in the future, but as of right now, I'm too hyped with this week's assignments (#3 and #5 are really shiny for me, and I _might try_ #6 later next week.)
+
+I also failed flat on my face to use my brain: grid-based movement requires some sort of "smart-snapping", and I only realized that I should have built that and THEN the move-point system earlier today.
+
+Getting back to the good'ol RNGenerator + Grid movement was a great experience, but I feel as though I didn't improve much on whatever I previously had, save from learning the room-connection algorithms. I should probably try exploring different lin. combinations of perlin noise, and even venture a bit into non-linear combinations to find what generates more interesting noise structures for 2d slices :v
+
+Also - I am deeply thoughtful about making a third dimension scroll-control to make the maze traversal more interesting.
+
+3. Targetting
+
+Sooo.... If Jocce keeps sending us crazy assignments, I might have my hands full for this log entry thing :p 
+
+However, I hope to be able to do his assignment stuff as he shoots them - it's a great deal of challenge and I frankly enjoyed seeing everyone else participate too - hopefully I'll find more people to share code with :)
+
+I believe I'm aiming at a "remake" of the gridmaze game with the 3d scrolling as I previously mentioned - but quite frankly, I do not know how that will go :v I want to learn a bit more before going full ham on personal projects like that again.
+
+Also - I drew some really nice textures for 2d filters, I probably should organize them and git them for future use
+
+
 # Entry date: 2021_08_20 (First week in FG_GP!)
 
 1. Rhythm Review

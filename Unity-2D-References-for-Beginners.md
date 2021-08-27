@@ -23,6 +23,8 @@ This is stuff that is still easy to grasp, and super useful for programming! But
 
 [Jason Weimann - Architecture basics](https://www.youtube.com/watch?v=8TIkManpEu4&list=LL&index=52)
 
+[Jason Weimann - Events via Scriptable objects](https://www.youtube.com/watch?v=lgA8KirhLEU)
+
 [Dapper Dino - Event Architecture](https://www.youtube.com/watch?v=iXNwWpG7EhM&list=PL-Zg-AWYP96bXQ_oc_Ie5Bkh5XeajHs3D&index=63&t=484s)
 
 [Infallible Code - Introduction to SOLID Principles in Unity](https://www.youtube.com/watch?v=QDldZWvNK_E)

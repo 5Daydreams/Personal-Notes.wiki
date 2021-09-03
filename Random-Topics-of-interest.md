@@ -54,4 +54,4 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 [FreeCodeCamp on Functional Programming](https://www.freecodecamp.org/news/the-principles-of-functional-programming/)
 
-[GDC - Data Oriented Design C++](https://www.youtube.com/watch?v=rX0ItVEVjHc&ab_channel=CppCon)
+[Haskell for imperative programmers](https://www.youtube.com/watch?v=AN-P1-IvsKQ&list=PLe7Ei6viL6jGp1Rfu0dil1JH1SHk9bgDV&index=4)

@@ -1,3 +1,26 @@
+# Entry date: 2021_09_05 (Poe's crafting is hard ;-;)
+
+1. Rhythm Review
+
+Fewer all nighters happened - but in all honesty, I also woke up late many days this week. I'm happy I woke up by myself on a saturday, but I'm terrified that I actually slept through the morning time soon after I woke up, so yeah... There was that...
+
+I managed to help several of the other students earlier this week - or at least I hope I helped? I'm concerned with my improvement, of course, but for us all to go fast, I'd really like to know how the heck can I help -.-'
+
+2. Topic Review
+
+Wow, this last week was kind of wild. I started doing some brainstorming for my big assignment, and I'm REALLY happy I started as early as today. I can already tell how complex the entire ordeal is, and I had plenty of minor roadblocks/hustles already. I finished up the perlin stuff, I'm really looking forward to polishing it later though - maybe use it as a template to make a PMD Red copy like I always wanted :v;
+
+I liked the whole "think of another game's system" idea, but I feel like I might have sabotaged myself into trying to 100% copy the system, because I did run into some inheritance hell by wednesday. I managed to solve it, but as David pointed out (huge shoutout, btw!), I shouldn't have used inheritance in the first place. I got annoyed because I thought that I was being careful with the architecture, but it turns out it was still spaghetti.
+
+3. Targetting
+
+Gotta pace it up - I've been very bad at optimizing my time into the assignment, and I'm pretty sure it's an uphill battle from now on, I can't keep going sluggish, can't have days like wednesday where I sulked for 3 hours trying to think about a smart solution when I know a suboptimal one - the first rule is making it work, and if it works you make it pretty - NOT the other way around.
+
+And heck. I'm thinking about actually going bonkers with the assignment and just bake up a squares&circles ARPG kind of thing. Jocce ended up being fundamentally the most important person for me to do this - he literally pushed me just enough so that I fell from my pedestal of "I can probably do it, so why start?" to "I can probably do it - when do I start?" - and that might just have been the SINGLE most crucial thing that happened last week.
+
+SO PUMPED. I hope to get something nice to showcase for next week (maybe apply glowy-shaders into rarity tiers, who knows?) but yeah - the whole system is going to take a while and I'm feeling considerably less comfortable about it now that I got my hands dirty - which is great :)
+
+
 # Entry date: 2021_08_27 (Jocce is a madman)
 
 1. Rhythm Review

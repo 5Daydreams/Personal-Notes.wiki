@@ -21,6 +21,8 @@ This is stuff that is still easy to grasp, and super useful for programming! But
 
 [Code Monkey - 2D Grid Tutorial](https://www.youtube.com/watch?v=waEsGu--9P8)
 
+[Making a 3D RPG with Brackeys!](https://www.youtube.com/watch?v=nu5nyrB9U_o&list=PLPV2KyIb3jR4KLGCCAciWQ5qHudKtYeP7&index=2)
+
 [Jason Weimann - Architecture basics](https://www.youtube.com/watch?v=8TIkManpEu4&list=LL&index=52)
 
 [Jason Weimann - Events via Scriptable objects](https://www.youtube.com/watch?v=lgA8KirhLEU)

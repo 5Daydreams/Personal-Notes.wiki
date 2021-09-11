@@ -18,7 +18,9 @@ I could just be biased because it was how this particular issue with my system w
 
 3. Targetting
 
-Gotta finish this freaking assignment. I'm surprised it took me as long as it did to get to where I am right now - but it's been good to see how I have killed a lot of inheritance, structs are the new bae, Scriptable Objects are terrible for lists and I absolutely need to find a smarter way to focus
+Gotta finish this freaking assignment. I'm surprised it took me as long as it did to get to where I am right now - but it's been good to see how I have killed a lot of inheritance, structs are the new bae, Scriptable Objects are terrible for lists and I absolutely need to find a smarter way to direct my focus.
+
+I had to refactor the code way to many times already to make it modular - maybe it's time to settle for functionality first, flexibility second.
 
 # Entry date: 2021_09_05 (Poe's crafting is hard ;-;)
 

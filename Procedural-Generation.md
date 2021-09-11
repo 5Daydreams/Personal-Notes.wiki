@@ -24,6 +24,8 @@ WOW. This thing is amazing. I really want to look into it for PCG:
 
 [Tim Holman - Generative Art Speedrun](https://www.youtube.com/watch?v=4Se0_w0ISYk)
 
+[An amazing showcase of the WFC algorithm](https://www.youtube.com/watch?v=0bcZb-SsnrA)
+
 [Jamis Buck on several maze algorithms](http://weblog.jamisbuck.org/2011/2/7/maze-generation-algorithm-recap)
 
 # Code Samples

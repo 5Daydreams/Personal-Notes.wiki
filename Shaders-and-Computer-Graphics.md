@@ -4,6 +4,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Some dude's tutorials on multi-lighting](https://blog.unity.com/technology/custom-lighting-in-shader-graph-expanding-your-graphs-in-2019)
 
+[Some CRAZY transformation scheme called Mobius transform](https://www.shadertoy.com/view/fdfSDH)
+
 [Daniel Ilett's tutorials](https://danielilett.com/tutorials/) - a great series with sample code for lots of topics, including but not limited to shaders
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public

@@ -12,7 +12,13 @@ I have been an absolute MORON on my architecture design, but that's not news to 
 
 When designing these "Lego-like-OOP" systems, I think it's best to make a flanking approach: I first tried to build the system by matching and connecting top-level structures, but that was terrible, so I instead trying making the bottom-level structure first, which also failed.
 
-The solution (or at least what seems to be the most workflow-friendly approach) is to actually think through how a _single unit_ of the system connects to it's top level and bottom level modules. By that I mean that I should NOT try to make things know other things from outside of their system, and instead try to make a unitary object behave as best as it can, clone it, and now see what's different between the clones - 
+The solution (or at least what seems to be the most workflow-friendly approach) is to actually think through how a _single unit_ of the system connects to it's top level and bottom level modules. By that I mean that I should NOT try to make things know other things from outside of their system, and instead try to make a unitary object behave as best as it can, "clone" it into a new type of item, and then see what's different between the clones.
+
+I could just be biased because it was how this particular issue with my system was solved though hahahahaha.
+
+3. Targetting
+
+Gotta finish this freaking assignment. I'm surprised it took me as long as it did to get to where I am right now - but it's been good to see how I have killed a lot of inheritance, structs are the new bae, Scriptable Objects are terrible for lists and I absolutely need to find a smarter way to focus
 
 # Entry date: 2021_09_05 (Poe's crafting is hard ;-;)
 

@@ -9,6 +9,14 @@ Code Samples - Any tutorial/article where there's an explanation of the logic an
 
 Miscellaneous - I still have no idea how to classify these, but they either are tangents or cool applications.
 
+# Wave Function Collapse
+
+WOW. This thing is amazing. I really want to look into it for PCG:
+
+[Gridbugs' article](https://www.gridbugs.org/wave-function-collapse/)
+
+[Robert Heaton's article](https://robertheaton.com/2018/12/17/wavefunction-collapse-algorithm/)
+
 
 # Inspirations and Ideas
 

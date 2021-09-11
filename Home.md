@@ -1,3 +1,19 @@
+# Entry date: 2021_09_11 (Still stuck with crafting xD)
+
+1. Rhythm Review
+
+Nope. This week was terrible due to external factors - I'm undersleeped, extremely tired and overall not feeling happy with my productivity, BUT - I struck an amazing Game-Jam-Speeedrun of sub-16 hours for a 2D shooter with lots of VFX stuff. Noice.
+
+I did get some people to talk to me, but I think this week and the next one are going to be all about people rushing into their big assignments... Crazy stuff.
+
+2. Topic Review
+
+I have been an absolute MORON on my architecture design, but that's not news to anyone - I think it was pretty good to get the assignment started as early as I did, because the architectural issues I've been running into were REALLY good learning:
+
+When designing these "Lego-like-OOP" systems, I think it's best to make a flanking approach: I first tried to build the system by matching and connecting top-level structures, but that was terrible, so I instead trying making the bottom-level structure first, which also failed.
+
+The solution (or at least what seems to be the most workflow-friendly approach) is to actually think through how a _single unit_ of the system connects to it's top level and bottom level modules. By that I mean that I should NOT try to make things know other things from outside of their system, and instead try to make a unitary object behave as best as it can, clone it, and now see what's different between the clones - 
+
 # Entry date: 2021_09_05 (Poe's crafting is hard ;-;)
 
 1. Rhythm Review

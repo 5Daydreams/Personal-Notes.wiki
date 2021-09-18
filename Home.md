@@ -1,4 +1,4 @@
-# Entry date: 2021_09_11 (Swoosh! Assignment done)
+# Entry date: 2021_09_18 (Swoosh! Assignment done)
 
 1. Rhythm review 
 

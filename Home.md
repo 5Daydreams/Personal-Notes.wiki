@@ -1,3 +1,25 @@
+# Entry date: 2021_09_11 (Swoosh! Assignment done)
+
+1. Rhythm review 
+
+God. What a week - I managed to keep in tabs with sleep, but not much with duties. I had to sort out a lot of trip-relevant stuff, and I actually had good interactions with sereveral other students, but not much in terms of code production for myself - but hey, it was awesome to present my stuff, I had a solid ground for testing what was interesting and what wasn't on my things, and I'm a bit sad I didn't manage to get all my shenanigans done.
+
+2. Topic review
+
+I liked the assignment. As in - I really think I need to flesh out a lot of stuff, improve on the architecture, but overall it was a really fun experience, and I'm hopefully going to be able to turn it into a really nice sort of plugin with a little bit of extra practice.
+
+That being said - I'm concerned with the fact that _MAYBE_ this entire thing is a crazy overscope from my part and I'll have to heavily tone down a lot of features for starting out - and then improve upon a functional system. 
+
+MAINLY, I hate it I'll have to think of a Formal Grammar that allows me to math into the modifiers at will - Add, Increase and More are good ways to know if I'm on the right track though, but as was mentioned by David - it is not system agnostic, and I don't even need the foreach loops (not that I understand how that should work, but if it's possible, it's worth investigating).
+
+3. Targetting
+
+Screw whatever - I have to get back into SDF's, make some self-studied algebra on them, and get a better grasp on how they actually work - I think I'm going to dive into a "meta-gon" idea, as in, generalizing metaballs into a "base-less geometry" type of thing.
+
+Now the question is - am I good enough for that? Hell nah - which exactly why this is an excelent opportunity for growth. I know I have it inside of me to do all of which is necessary, I just need to get my freaking life straight (these next two weeks are absolutely going to be hectic, hands down) and then step onto it.
+
+And not freak out - that's quite important, lol.
+
 # Entry date: 2021_09_11 (Still stuck with crafting xD)
 
 1. Rhythm Review

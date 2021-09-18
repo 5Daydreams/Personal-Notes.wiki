@@ -20,6 +20,8 @@ Now the question is - am I good enough for that? Hell nah - which exactly why th
 
 And not freak out - that's quite important, lol.
 
+Also - minor sidetrack note: to devlog or not to devlog? That is the question... I've been hesitant on it for a while, but I think I can get myself some comfy 3~4 hours on saturday mornings to do some lil' code stuff on the interwebs. Let's leave that to Sweden though.
+
 # Entry date: 2021_09_11 (Still stuck with crafting xD)
 
 1. Rhythm Review

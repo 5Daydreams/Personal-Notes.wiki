@@ -16,7 +16,7 @@ MAINLY, I hate it I'll have to think of a Formal Grammar that allows me to math 
 
 Screw whatever - I have to get back into SDF's, make some self-studied algebra on them, and get a better grasp on how they actually work - ~~I think I'm going to dive into a "meta-gon" idea, as in, generalizing metaballs into a "base-less geometry" type of thing.~~
 
-~~Now the question is - am I good enough for that? Hell nah - which exactly why this is an excelent opportunity for growth. I know I have it inside of me to do all of which is necessary, I just need to get my freaking life straight (these next two weeks are absolutely going to be hectic, hands down) and then step onto it.~~ 
+~~Now the question is - am I good enough for that? Hell nah - which exactly why this is an excelent opportunity for growth.~~ I know I have it inside of me to do all of which is necessary, I just need to get my freaking life straight (these next two weeks are absolutely going to be hectic, hands down) and then step onto it. 
 
 * ! update -> Upon doing some bit of research I kind of noticed that metaballs are cool and all, but SDF's have a broader range of interesting use-cases, and I'm really considering dropping metaballs for a while, because I believe I'll bump into them as a subset of SDF's. And the whole idea of "generalizing metaballs" sounds exactly like the type of manipulation you can eventually do with a solid foundation on SDF's based on what I have been seeing.
 

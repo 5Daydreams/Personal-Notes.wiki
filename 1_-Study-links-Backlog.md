@@ -5,7 +5,7 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 # High relevance
 
-[Allan Zucconi's SDF tutorials](https://www.alanzucconi.com/2016/07/01/signed-distance-functions/)
+[Allan Zucconi's Volumetric Rendering tutorials](https://www.alanzucconi.com/2016/07/01/volumetric-rendering/)
 
 [VFX Breakdown of a real-life metaballs effect](https://www.youtube.com/watch?v=V8lqe_GH6QE&ab_channel=CGMatter)
 

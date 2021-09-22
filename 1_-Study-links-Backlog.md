@@ -7,6 +7,8 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 [Allan Zucconi's Volumetric Rendering tutorials](https://www.alanzucconi.com/2016/07/01/volumetric-rendering/)
 
+[Using SDf's to make a cartooney girl taking a selfie](https://www.youtube.com/watch?v=8--5LwHRhjk)
+
 [VFX Breakdown of a real-life metaballs effect](https://www.youtube.com/watch?v=V8lqe_GH6QE&ab_channel=CGMatter)
 
 [Catlike Coding - Marching Squares](https://catlikecoding.com/unity/tutorials/marching-squares/)

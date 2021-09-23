@@ -1,4 +1,12 @@
+# Entry date: 2021_09_23 (First math week with Freya)
+
+1. Rhythm Review
+
+I actually felt slow this week! But not due to tired/hard stuff, I guess it's mostly pre-trip-stress. I tried to stray away from hard assignments too - Don't want to get my head hard-wrapped on stuff before the flight, otherwise I'll overthink it xD
+
+
 # Entry date: 2021_09_18 (Swoosh! Assignment done)
+
 
 1. Rhythm review 
 

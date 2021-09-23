@@ -4,6 +4,14 @@
 
 I actually felt slow this week! But not due to tired/hard stuff, I guess it's mostly pre-trip-stress. I tried to stray away from hard assignments too - Don't want to get my head hard-wrapped on stuff before the flight, otherwise I'll overthink it xD
 
+2. Topic Review
+
+Just... Mathsy stuff? I liked the laser thingy we did though. I kind of feel like it'll be best if I just focus on 2D or 3D SDF algebra for a while though. I have seen too much not to feel impacted.
+
+3. Targetting
+
+SDF's. Metaballs are kind of contained in SDF's as I suspected. Inigo Quilez has amazing resources! And I'll probably have a lot to get absorb by even going back to my previous SDF code :v
+
 
 # Entry date: 2021_09_18 (Swoosh! Assignment done)
 

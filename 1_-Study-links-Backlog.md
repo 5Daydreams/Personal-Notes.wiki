@@ -3,11 +3,13 @@ _Hello there!_
 If you're here, you are looking for whatever I am currently studying. I don't advise trying to do the same stuff, but I do think you should build up a backlog of your own :v
 
 
-# High relevance
-
-[Allan Zucconi's Volumetric Rendering tutorials](https://www.alanzucconi.com/2016/07/01/volumetric-rendering/)
+# Priority Watchlist
 
 [Sebastian Lague's Portals](https://www.youtube.com/watch?v=cWpFZbjtSQg)
+
+[Brackeys on Portals](https://www.youtube.com/watch?v=cuQao3hEKfs)
+
+[Allan Zucconi's Volumetric Rendering tutorials](https://www.alanzucconi.com/2016/07/01/volumetric-rendering/)
 
 [Sebastian Lague's Raymarching + links in description](https://www.youtube.com/watch?v=Cp5WWtMoeKg)
 

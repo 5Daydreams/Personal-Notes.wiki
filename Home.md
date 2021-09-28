@@ -1,3 +1,7 @@
+# Minor interjection (Living on site!) 2021_09_28 
+
+Previous scope gets yeeted, it's portals time.
+
 # Entry date: 2021_09_23 (First math week with Freya)
 
 1. Rhythm Review

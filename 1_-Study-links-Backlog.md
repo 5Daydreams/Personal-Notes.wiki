@@ -35,6 +35,8 @@ If you're here, you are looking for whatever I am currently studying. I don't ad
 
 # Low Relevance / actual backlog
 
+[Our machinery data structures](https://ourmachinery.com/post/data-structures-part-1-bulk-data/)
+
 [Marc Ten Bosch on Rotors](https://marctenbosch.com/quaternions/)
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html) 

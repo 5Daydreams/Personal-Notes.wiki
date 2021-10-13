@@ -10,6 +10,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public
 
+[SDFs inigo Quillez](https://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm)
+
 [Inigo Quilez' website](https://iquilezles.org/www/index.htm)
 
 [GLSL SDF Functions](http://mercury.sexy/hg_sdf/)

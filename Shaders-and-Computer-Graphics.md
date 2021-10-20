@@ -14,6 +14,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Inigo Quilez' website](https://iquilezles.org/www/index.htm)
 
+[Ronja sent me this link on code reusage for shading langs](https://xoofx.com/blog/2011/11/24/advanced-hlsl-using-closures-and/)
+
 [GLSL SDF Functions](http://mercury.sexy/hg_sdf/)
 
 [Data compression for files](https://blog.unity.com/technology/announcing-unitys-new-data-compression-team)

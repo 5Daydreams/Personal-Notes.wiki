@@ -10,23 +10,11 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public
 
-[SDFs inigo Quillez](https://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm)
-
-[Inigo Quilez' website](https://iquilezles.org/www/index.htm)
-
 [Ronja sent me this link on code reusage for shading langs](https://xoofx.com/blog/2011/11/24/advanced-hlsl-using-closures-and/)
-
-[GLSL SDF Functions](http://mercury.sexy/hg_sdf/)
 
 [Data compression for files](https://blog.unity.com/technology/announcing-unitys-new-data-compression-team)
 
 [Outline conundrums](https://alexanderameye.github.io/notes/rendering-outlines/)
-
-[Raytracing in a weekend!](https://raytracing.github.io/books/RayTracingInOneWeekend.html#overview)
-
-[Jamie Wong: Metaballs and Marching Squares](http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/)
-
-[More Metaboiis](https://www.khanacademy.org/computer-programming/Metaballs!/6209526669246464)
 
 [Febucci's Blog - there's more than just shaders](https://www.febucci.com/blog/)
 

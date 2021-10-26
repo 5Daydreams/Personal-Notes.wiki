@@ -1,0 +1,1 @@
+[Michael Penn's talk on discrete calculus](https://www.youtube.com/watch?v=FNh-Xkfnu1M)

@@ -13,6 +13,8 @@ Miscellaneous - I still have no idea how to classify these, but they either are 
 
 WOW. This thing is amazing. I really want to look into it for PCG:
 
+[A Medium article by Mateusz Bugaj](https://medium.com/swlh/wave-function-collapse-tutorial-with-a-basic-exmaple-implementation-in-python-152d83d5cdb1)
+
 [Gridbugs' article](https://www.gridbugs.org/wave-function-collapse/)
 
 [Robert Heaton's article](https://robertheaton.com/2018/12/17/wavefunction-collapse-algorithm/)

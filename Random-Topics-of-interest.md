@@ -20,6 +20,8 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 # Text
 
+[An algorithms book](https://goalkicker.com/AlgorithmsBook/)
+
 [A friggin' HUGE C# book](https://books.goalkicker.com/CSharpBook/)
 
 [Assembly definitions](https://gametorrahod.com/how-to-asmdef-upm/)

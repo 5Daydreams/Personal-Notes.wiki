@@ -1,1 +1,0 @@
-[Jamie Wong on Raymarching SDFs](http://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)

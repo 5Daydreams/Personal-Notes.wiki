@@ -17,6 +17,8 @@ WOW. This thing is amazing. I really want to look into it for PCG:
 
 [Gridbugs' article](https://www.gridbugs.org/wave-function-collapse/)
 
+[Unity playlist on WFC](https://www.youtube.com/watch?v=ws4r3wLPNSE&list=PLcRSafycjWFeKAS40OdIvhL7j-vsgE3eg)
+
 [Robert Heaton's article](https://robertheaton.com/2018/12/17/wavefunction-collapse-algorithm/)
 
 

@@ -8,6 +8,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Stencil Buffer Portal](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 
+[Raytracing in a weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html#outputanimage/theppmimageformat)
+
 [Daniel Ilett's tutorials](https://danielilett.com/tutorials/) - a great series with sample code for lots of topics, including but not limited to shaders
 
 [Ronja's Shader Tutorials](https://www.ronja-tutorials.com/) - an amazing compendium with source code at the end! Shoutout to Ronja for making these public

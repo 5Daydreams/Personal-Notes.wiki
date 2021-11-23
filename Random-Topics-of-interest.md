@@ -24,6 +24,8 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 [A friggin' HUGE C# book](https://books.goalkicker.com/CSharpBook/)
 
+[Sum types](https://chadaustin.me/2015/07/sum-types/)
+
 [Assembly definitions](https://gametorrahod.com/how-to-asmdef-upm/)
 
 [Pico-8 collisions](https://twitter.com/OuzzGame/status/1392968010307100674)

@@ -48,6 +48,8 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 [Ronja - Shader Tutorials](https://www.ronja-tutorials.com/?flipped=true)
 
+[GLU LookAt function](https://www.khronos.org/registry/OpenGL-Refpages/gl2.1/xhtml/gluLookAt.xml)
+
 # Functional Programming/ Vamolessa
 
 [Links from Vamolessa](https://github.com/vamolessa/wiki/wiki/minimalist-code)

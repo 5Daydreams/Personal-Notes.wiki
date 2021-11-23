@@ -32,6 +32,8 @@ Things that I either didn't read yet or didn't fully comprehend on previous read
 
 [L-Systems](https://mzucker.github.io/2020/03/28/optimizing-lsystems.html)
 
+[C# records (instead of classes and structs)](https://stackoverflow.com/questions/64816714/when-to-use-record-vs-class-vs-struct)
+
 [Procedural Generation Blog Article](https://johnnycode.com/2016/11/08/procedural-generation-101-for-games/)
 
 [Procedural Generation SBGames Article](https://www.sbgames.org/proceedings2020/ComputacaoShort/209325.pdf)

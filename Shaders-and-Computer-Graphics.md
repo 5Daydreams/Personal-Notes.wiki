@@ -6,7 +6,7 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Some CRAZY transformation scheme called Mobius transform](https://www.shadertoy.com/view/fdfSDH)
 
-[Stencil Buffer Portal](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
+[Halloween Cat Stencil Buffer Portal](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 
 [Raytracing in a weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html#outputanimage/theppmimageformat)
 

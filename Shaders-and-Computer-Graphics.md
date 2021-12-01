@@ -22,6 +22,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Febucci's Blog - there's more than just shaders](https://www.febucci.com/blog/)
 
+[Fancy stuff with projections](https://pomax.github.io/three-point-perspective/)
+
 [Crazy-ass geometry shaders](https://gamedevbill.com/unity-vertex-shader-and-geometry-shader-tutorial/)
 
 [Unreal optimization for arts](https://unrealartoptimization.github.io/book/process/measuring-performance/)

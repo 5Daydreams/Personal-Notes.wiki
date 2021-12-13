@@ -2,6 +2,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Two toned toon-smoke](https://blog.ldev.app/building-a-toon-smoke-particle-shader-in-shader-graph/)
 
+[Random website on several cool things](https://spacesymmetrystructure.wordpress.com/category/cellular-automata/)
+
 [Alex Lindman's tutorials on multi-lighting](https://blog.unity.com/technology/custom-lighting-in-shader-graph-expanding-your-graphs-in-2019)
 
 [Some CRAZY transformation scheme called Mobius transform](https://www.shadertoy.com/view/fdfSDH)

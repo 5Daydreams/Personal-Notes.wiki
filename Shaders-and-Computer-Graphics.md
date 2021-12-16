@@ -6,6 +6,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Alex Lindman's tutorials on multi-lighting](https://blog.unity.com/technology/custom-lighting-in-shader-graph-expanding-your-graphs-in-2019)
 
+[Book of Shaders](https://thebookofshaders.com/)
+
 [Some CRAZY transformation scheme called Mobius transform](https://www.shadertoy.com/view/fdfSDH)
 
 [Halloween Cat Stencil Buffer Portal](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)

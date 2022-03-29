@@ -1,5 +1,7 @@
 The craziest conundrums - lots of the stuff in here is pretty awesome, but it takes a little bit of time to get into how HLSL and shader coding works. If you've never programmed before, I highly recommend you not to focus here, but once you need to polish your artstuffs, this is heaven!
 
+# Newsletters and similars
+
 [Graphics Weekly newsletter by Jendrik!](https://www.jendrikillner.com/article_database/)
 
 [Two toned toon-smoke](https://blog.ldev.app/building-a-toon-smoke-particle-shader-in-shader-graph/)
@@ -37,3 +39,13 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 [Freya's intro to shaders in Unity (using HLSL) ](https://www.youtube.com/watch?v=9WW5-0N1DsI) - FREYA IS THE ULTIMATE PERFECT TEACHER. This is my faaaavorite tutorial ever and I'll fight anyone who tries to say otherwise.
 
 [Manuela Xibanya's shader tutorial here on github!](https://github.com/Xibanya/ShaderTutorials)
+
+# Camera and portals
+
+[Tom Hulton - Rendering portals with Unity](http://tomhulton.blogspot.com/2015/08/portal-rendering-with-offscreen-render.html)
+
+[Turiyaware - A bugfix to some UI issue](https://www.turiyaware.com/blog/a-solution-to-unitys-camera-worldtoscreenpoint-causing-ui-elements-to-display-when-object-is-behind-the-camera)
+
+[ScratchPixel - An overview on how the matrices and projections work on cameras](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/projection-matrices-what-you-need-to-know-first)
+
+[An article on Oblique Projections](http://www.terathon.com/lengyel/Lengyel-Oblique.pdf)

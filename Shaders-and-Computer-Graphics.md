@@ -1,3 +1,5 @@
+DISCLAIMER - this page is currently a mess and I should probably reorganize some stuff.
+
 The craziest conundrums - lots of the stuff in here is pretty awesome, but it takes a little bit of time to get into how HLSL and shader coding works. If you've never programmed before, I highly recommend you not to focus here, but once you need to polish your artstuffs, this is heaven!
 
 # Newsletters and similars

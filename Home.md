@@ -1,3 +1,19 @@
+# Entry date: 2022_03_29 (So... Stuff happened xD)
+
+A lot of things have been moving on fast, and I forgot to write down stuff here. It's been a nice ride, but let's get this up to date:
+
+1. Rhythm Review
+
+I have reached the point of burnout recently, lost my pace and completely got my sleep schedule flipped upside down. I have to start pacing myself again, and hopefully get some fun stuff to post over here.
+
+2. Topic Review (more like topic choice really)
+
+I feel like I will have to dabble into Blender, maybe Krita, and get some good models / textures to work my shaders with.
+
+3. Targetting
+
+Right now, I just need to get my shit done. It's been waaaaaaaaaaay too long since I actually logged this, and I kind of feel like I wasted time more than I burnout-recovered in the past few weeks.
+
 # Minor interjection (Living on site!) 2021_09_28 
 
 Previous scope gets yeeted, it's portals time.

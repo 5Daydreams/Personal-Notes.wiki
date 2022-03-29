@@ -10,10 +10,6 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Alex Lindman's tutorials on multi-lighting](https://blog.unity.com/technology/custom-lighting-in-shader-graph-expanding-your-graphs-in-2019)
 
-[Book of Shaders](https://thebookofshaders.com/)
-
-[Some CRAZY transformation scheme called Mobius transform](https://www.shadertoy.com/view/fdfSDH)
-
 [Halloween Cat Stencil Buffer Portal](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 
 [Raytracing in a weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html#outputanimage/theppmimageformat)
@@ -49,3 +45,9 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 [ScratchPixel - An overview on how the matrices and projections work on cameras](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/projection-matrices-what-you-need-to-know-first)
 
 [An article on Oblique Projections](http://www.terathon.com/lengyel/Lengyel-Oblique.pdf)
+
+# Miscellanous
+
+[Book of Shaders](https://thebookofshaders.com/)
+
+[Some CRAZY transformation scheme called Mobius transform](https://www.shadertoy.com/view/fdfSDH)

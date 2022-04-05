@@ -12,6 +12,10 @@ I have decided to lowkey ignore cpp for some time, and I was planning to delve f
 
 Make a game with unreal cpp. Hopefully something like a Hat in Time, but a bit simpler.
 
+4. Remarks
+
+I should not be this mad, it was my fault that I didn't want to work before, but I'm still mad that I'm behind, I guess.
+
 # Entry date: 2022_03_29 (So... Stuff happened xD)
 
 A lot of things have been moving on fast, and I forgot to write down stuff here. It's been a nice ride, but let's get this up to date:

@@ -1,3 +1,17 @@
+# Entry date: 2022_04_05
+
+1. Rhythm Review 
+
+Been good. Kinda mad about not being as fast as I was back in unity, but hey, learning sucks on the early bits, I guess :v
+
+2. Topic Review
+
+I have decided to lowkey ignore cpp for some time, and I was planning to delve further and deeper into shader stuff, but I will have to play a bit around with it I guess. Spite, I guess?
+
+3. Targeting 
+
+Make a game with unreal cpp. Hopefully something like a Hat in Time, but a bit simpler.
+
 # Entry date: 2022_03_29 (So... Stuff happened xD)
 
 A lot of things have been moving on fast, and I forgot to write down stuff here. It's been a nice ride, but let's get this up to date:
@@ -10,7 +24,7 @@ I have reached the point of burnout recently, lost my pace and completely got my
 
 I feel like I will have to dabble into Blender, maybe Krita, and get some good models / textures to work my shaders with.
 
-3. Targetting
+3. Targeting
 
 Right now, I just need to get my shit done. It's been waaaaaaaaaaay too long since I actually logged this, and I kind of feel like I wasted time more than I burnout-recovered in the past few weeks.
 
@@ -28,7 +42,7 @@ I actually felt slow this week! But not due to tired/hard stuff, I guess it's mo
 
 Just... Mathsy stuff? I liked the laser thingy we did though. I kind of feel like it'll be best if I just focus on 2D or 3D SDF algebra for a while though. I have seen too much not to feel impacted.
 
-3. Targetting
+3. Targeting
 
 SDF's. Metaballs are kind of contained in SDF's as I suspected. Inigo Quilez has amazing resources! And I'll probably have a lot to get absorb by even going back to my previous SDF code :v
 
@@ -48,7 +62,7 @@ That being said - I'm concerned with the fact that _MAYBE_ this entire thing is 
 
 MAINLY, I hate it I'll have to think of a Formal Grammar that allows me to math into the modifiers at will - Add, Increase and More are good ways to know if I'm on the right track though, but as was mentioned by David - it is not system agnostic, and I don't even need the foreach loops (not that I understand how that should work, but if it's possible, it's worth investigating).
 
-3. Targetting
+3. Targeting
 
 Screw whatever - I have to get back into SDF's, make some self-studied algebra on them, and get a better grasp on how they actually work - ~~I think I'm going to dive into a "meta-gon" idea, as in, generalizing metaballs into a "base-less geometry" type of thing.~~
 
@@ -78,7 +92,7 @@ The solution (or at least what seems to be the most workflow-friendly approach) 
 
 I could just be biased because it was how this particular issue with my system was solved though hahahahaha.
 
-3. Targetting
+3. Targeting
 
 Gotta finish this freaking assignment. I'm surprised it took me as long as it did to get to where I am right now - but it's been good to see how I have killed a lot of inheritance, structs are the new bae, Scriptable Objects are terrible for lists and I absolutely need to find a smarter way to direct my focus.
 
@@ -98,7 +112,7 @@ Wow, this last week was kind of wild. I started doing some brainstorming for my 
 
 I liked the whole "think of another game's system" idea, but I feel like I might have sabotaged myself into trying to 100% copy the system, because I did run into some inheritance hell by wednesday. I managed to solve it, but as David pointed out (huge shoutout, btw!), I shouldn't have used inheritance in the first place. I got annoyed because I thought that I was being careful with the architecture, but it turns out it was still spaghetti.
 
-3. Targetting
+3. Targeting
 
 Gotta pace it up - I've been very bad at optimizing my time into the assignment, and I'm pretty sure it's an uphill battle from now on, I can't keep going sluggish, can't have days like wednesday where I sulked for 3 hours trying to think about a smart solution when I know a suboptimal one - the first rule is making it work, and if it works you make it pretty - NOT the other way around.
 
@@ -131,7 +145,7 @@ Getting back to the good'ol RNGenerator + Grid movement was a great experience, 
 
 Also - I am deeply thoughtful about making a third dimension scroll-control to make the maze traversal more interesting.
 
-3. Targetting
+3. Targeting
 
 Sooo.... If Jocce keeps sending us crazy assignments, I might have my hands full for this log entry thing :p 
 

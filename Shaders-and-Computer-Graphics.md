@@ -4,6 +4,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 # Unreal Engine
 
+[Global Shaders (?) in unreal engine](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Rendering/ShaderDevelopment/AddingGlobalShaders/)
+
 [Compute shaders in unreal engine](https://medium.com/realities-io/using-compute-shaders-in-unreal-engine-4-f64bac65a907) - (more references at the far bottom)
 
 # Newsletters and similars

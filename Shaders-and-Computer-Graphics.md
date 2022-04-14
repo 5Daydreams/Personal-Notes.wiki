@@ -44,6 +44,8 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Manuela Xibanya's shader tutorial here on github!](https://github.com/Xibanya/ShaderTutorials)
 
+[Shader code in Unity with URP support](https://www.cyanilux.com/tutorials/urp-shader-code/)
+
 # Camera and portals
 
 [Tom Hulton - Rendering portals with Unity](http://tomhulton.blogspot.com/2015/08/portal-rendering-with-offscreen-render.html)

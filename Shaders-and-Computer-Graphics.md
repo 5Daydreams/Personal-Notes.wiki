@@ -40,7 +40,7 @@ The craziest conundrums - lots of the stuff in here is pretty awesome, but it ta
 
 [Unreal optimization for arts](https://unrealartoptimization.github.io/book/process/measuring-performance/)
 
-[Freya's intro to shaders in Unity (using HLSL) ](https://www.youtube.com/watch?v=9WW5-0N1DsI) - FREYA IS THE ULTIMATE PERFECT TEACHER. This is my faaaavorite tutorial ever and I'll fight anyone who tries to say otherwise.
+[Freya's intro to shaders in Unity (using HLSL) ](https://www.youtube.com/watch?v=9WW5-0N1DsI)
 
 [Manuela Xibanya's shader tutorial here on github!](https://github.com/Xibanya/ShaderTutorials)
 
